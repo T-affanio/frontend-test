@@ -1,0 +1,15 @@
+@import "./hero.css";
+@import "./responsive.css";
+@import "./results.css";
+@import "./search.css";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+  font-family:"Montserrat",sans-serif;
+  background:#fff;
+}

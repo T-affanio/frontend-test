@@ -1,0 +1,60 @@
+/* DESKTOP */
+.hero {
+  position: relative;
+  background-color: #75c9a6;
+  min-height: 500px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+.hero-left,
+.hero-right,
+.hero-person {
+  position: absolute;
+  bottom: 0;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.hero-left{
+  left:0;
+  width: 862px;;
+  height:100%;
+  background-image:url("/images/hero/desktop/left-leaves.png");
+}
+.hero-right {
+  right: 0;
+  width: 361px;
+  height:100%;
+  background-image: url(/images/hero/desktop/right-leaves.png);
+  z-index: 2;
+}
+.hero-person {
+  left: 50%;
+  transform: translateX(28%);
+  width: 335px;
+  height: 428px;
+  background-image: url(/images/hero/desktop/plantperson.png);
+  z-index: 1;
+  background-position: bottom;
+}
+.hero-content {
+  position: relative;
+  z-index: 3;
+  margin-left: 270px;
+  color: white;
+}
+.hero-content h1{
+  margin-top: 40px;
+  font-size: 52px;
+}
+.hero-arrow{
+  position: relative;
+  background-image: url(/images/icons/arrow-down.svg);
+  background-size: cover;
+  background-position: bottom;
+  margin-top:30px ;
+  height:40px ;
+  width: 35px;
+}
+
+/* Mobile */

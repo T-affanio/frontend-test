@@ -1,0 +1,89 @@
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 600px;
+  }
+
+  .hero-person {
+    width: 190px;
+    z-index: 1;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .plants-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 600px;
+  }
+
+  .hero-left,
+  .hero-right {
+    display: none;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -25%;
+    left: 0;
+    width: 100%;
+    min-height: 600px;
+    background: url("../images/hero/mobile/mobile-leaves.png") no-repeat top
+      center / cover;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .hero-person {
+    width: 276px;
+    height: 234px;
+    background-image: url("../images/hero/mobile/mobile-plantperson.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    margin-bottom: 10px;
+}
+
+  .hero-content {
+    margin-left: 24px;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .search-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .results {
+    padding: 60px 24px;
+  }
+
+  .results-header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .plants-container {
+    grid-template-columns: 1fr;
+  }
+
+  .no-results {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+}

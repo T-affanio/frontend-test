@@ -1,0 +1,53 @@
+.search-area {
+  padding: 80px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.filter-card-sun,
+.filter-card-water,
+.filter-card-pets {
+  width: 221px;
+  font-size: 14px;
+}
+
+.img-filter-card-sun {
+  background-image: url(/images/illustrations/sun.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 75px;
+}
+.img-filter-card-water {
+  background-image: url(/images/illustrations/wateringcan.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 75px;
+}
+.img-filter-card-pets {
+  background-image: url(/images/illustrations/dog.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 75px;
+}
+
+#sun-select,
+#water-select,
+#pets-select {
+  margin-top: 24px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 40px;
+  border: 1px solid #c4c4c4;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 1s;
+}
+
+#sun-select:focus,
+#water-select:focus,
+#pets-select:focus {
+  outline: none;
+  border-color: #15573f;
+}

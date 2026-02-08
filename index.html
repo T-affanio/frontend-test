@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
   <head>
     <title>YpNext FrontEnd Test - Greenthumb</title>
@@ -8,10 +8,79 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./index.scss" />
+    <link rel="stylesheet" href="./css/main.css" />
   </head>
 
   <body>
-    <img src="images/icons/logo-white.svg" alt="Greenthumb" />
+    <header class="hero">
+      <div class="hero-left"></div>
+      <div class="hero-person"></div>
+      <div class="hero-right"></div>
+
+      <div class="hero-content">
+        <img src="images/icons/logo-white.svg" alt="Greenthumb" />
+        <h1>Find your<br />next green<br />friend</h1>
+        <div class="hero-arrow"></div>
+      </div>
+    </header>
+    <main>
+      <!-- Search Area -->
+      <section class="search-area">
+        <!-- Card Sun -->
+        <div class="filter-card-sun">
+          <div class="img-filter-card-sun"></div>
+          <p>1. set the amout of <b>sunlight</b> your plant will get.</p>
+          <select name="" id="sun-select">
+            <option value="">Select...</option>
+            <option value="no">No sunlight</option>
+            <option value="low">Low sunlight</option>
+            <option value="high">High sunlight</option>
+          </select>
+        </div>
+        <!-- Card Water -->
+        <div class="filter-card-water">
+          <div class="img-filter-card-water"></div>
+          <p>2. How often do you want to <b>water</b> your plant?</p>
+          <select name="" id="water-select">
+            <option value="">Select...</option>
+            <option value="regularly">Regularly</option>
+            <option value="daily">Daily</option>
+            <option value="rarely">Rarely</option>
+          </select>
+        </div>
+        <!-- Card Pets -->
+        <div class="filter-card-pets">
+          <div class="img-filter-card-pets"></div>
+          <p>3. Do you have pets? Do they <b>chew</b> plants?</p>
+          <select name="" id="pets-select">
+            <option value="">Select...</option>
+            <option value="true">True</option>
+            <option value="false">False</option>
+          </select>
+        </div>
+      </section>
+      <!-- Results -->
+      <section class="results">
+        <div class="results-header hidden">
+          <img src="/images/illustrations/pick.png" />
+          <h2>Our picks for you</h2>
+        </div>
+        <div class="plants-container"></div>
+
+        <!-- No results -->
+        <div class="no-results">
+          <div class="no-results-text">
+            <h2>No results yet...</h2>
+            <p>
+              Use the filters above to find <br />
+              the plant that bast fits your <br />
+              enviroment :)
+            </p>
+          </div>
+          <div class="no-results-img"></div>
+        </div>
+      </section>
+    </main>
+    <script src="/script.js"></script>
   </body>
 </html>
